@@ -1,0 +1,142 @@
+{
+  "theme": {
+    "mode": "dark",
+    "archetype": "2 (Performance Pro - Luxury Edition)",
+    "description": "Apple-inspired, luxury black, white, and neon green design. High contrast, sleek glassmorphism, and premium typography. Avoids typical 'gym bro' aesthetics in favor of a high-end 'Performance Lab' vibe."
+  },
+  "colors": {
+    "background": {
+      "primary": "#050505",
+      "secondary": "#0A0A0A",
+      "tertiary": "#111111"
+    },
+    "accent": {
+      "primary": "#CCFF00",
+      "hover": "#B3E600"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A",
+      "inverse": "#000000"
+    },
+    "surface": {
+      "glass": "rgba(255, 255, 255, 0.03)",
+      "glass_border": "rgba(255, 255, 255, 0.08)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Clash Display, sans-serif",
+      "body": "Manrope, sans-serif"
+    },
+    "rules": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tighter uppercase leading-none",
+      "h2": "text-4xl sm:text-5xl font-semibold tracking-tight uppercase",
+      "h3": "text-2xl sm:text-3xl font-medium tracking-tight",
+      "body": "text-base sm:text-lg font-normal leading-relaxed text-zinc-400",
+      "labels": "text-xs font-bold tracking-[0.2em] uppercase text-zinc-500"
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-6 lg:px-8",
+    "section_padding": "py-24 sm:py-32",
+    "grid": {
+      "bento_features": "grid grid-cols-1 md:grid-cols-3 gap-6",
+      "masonry_gallery": "columns-1 sm:columns-2 md:columns-3 gap-4 space-y-4"
+    },
+    "border_radius": "rounded-2xl"
+  },
+  "visual_effects": {
+    "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+    "glow": "drop-shadow-[0_0_15px_rgba(204,255,0,0.4)]",
+    "image_overlay": "bg-gradient-to-b from-black/40 via-black/60 to-[#050505]"
+  },
+  "motion": {
+    "scrolling": "Lenis smooth scrolling mandatory",
+    "animations": {
+      "reveal": {
+        "initial": { "opacity": 0, "y": 30 },
+        "whileInView": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.6, "ease": "easeOut" }
+      },
+      "stagger": {
+        "container": { "hidden": { "opacity": 0 }, "show": { "opacity": 1, "transition": { "staggerChildren": 0.1 } } },
+        "item": { "hidden": { "opacity": 0, "y": 20 }, "show": { "opacity": 1, "y": 0 } }
+      },
+      "hover": "hover:-translate-y-1 hover:shadow-lg hover:border-white/20 transition-all duration-300"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#CCFF00] text-black font-bold uppercase tracking-wide px-8 py-4 rounded-full hover:bg-[#B3E600] transition-colors",
+      "secondary": "bg-transparent text-white border border-white/20 font-bold uppercase tracking-wide px-8 py-4 rounded-full hover:bg-white/5 transition-colors backdrop-blur-md"
+    },
+    "cards": {
+      "base": "bg-[#0A0A0A] border border-white/10 rounded-2xl p-8 hover:border-white/20 transition-all duration-300",
+      "pricing": "relative bg-[#0A0A0A] border border-white/10 rounded-2xl p-8 flex flex-col gap-6. Highlighted tier gets border-[#CCFF00] and shadow-[0_0_30px_rgba(204,255,0,0.15)]"
+    },
+    "navbar": "fixed top-0 w-full z-50 transition-all duration-300 backdrop-blur-xl bg-black/50 border-b border-white/5",
+    "floating_actions": "fixed bottom-8 right-8 flex flex-col gap-4 z-50"
+  },
+  "media": {
+    "hero_video_or_image": {
+      "url": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwzfHxwcmVtaXVtJTIwZ3ltJTIwd29ya291dCUyMGRhcmt8ZW58MHx8fHwxNzgyODkwNTkzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark, premium shot of man lifting barbell in gym"
+    },
+    "about_image": {
+      "url": "https://images.unsplash.com/photo-1689877020200-403d8542d95d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHw0fHxwcmVtaXVtJTIwZ3ltJTIwd29ya291dCUyMGRhcmt8ZW58MHx8fHwxNzgyODkwNTkzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Gym filled with modern machines and weights in dark lighting"
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1637430308606-86576d8fef3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwZ3ltJTIwd29ya291dCUyMGRhcmt8ZW58MHx8fHwxNzgyODkwNTkzfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1728486145245-d4cb0c9c3470?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxwcmVtaXVtJTIwZ3ltJTIwd29ya291dCUyMGRhcmt8ZW58MHx8fHwxNzgyODkwNTkzfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.pexels.com/photos/35540076/pexels-photo-35540076.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29825228/pexels-photo-29825228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "trainers": [
+      {
+        "url": "https://images.unsplash.com/photo-1610312856669-2cee66b2949c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwdHJhaW5lciUyMHBvcnRyYWl0JTIwYmxhY2slMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc4Mjg5MDU5M3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Fitness trainer portrait black background 1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1627890477227-eaf544b04e2d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxmaXRuZXNzJTIwdHJhaW5lciUyMHBvcnRyYWl0JTIwYmxhY2slMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc4Mjg5MDU5M3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Fitness trainer portrait black background 2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1703837543381-5545225438a7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwzfHxmaXRuZXNzJTIwdHJhaW5lciUyMHBvcnRyYWl0JTIwYmxhY2slMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc4Mjg5MDU5M3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Fitness trainer portrait black background 3"
+      }
+    ]
+  },
+  "testing": {
+    "data_testids": [
+      "hero-join-now-button",
+      "hero-book-trial-button",
+      "nav-link-home",
+      "nav-link-about",
+      "nav-link-programs",
+      "nav-link-membership",
+      "nav-link-trainers",
+      "nav-link-contact",
+      "pricing-plan-card",
+      "pricing-subscribe-button",
+      "trainer-card",
+      "faq-accordion-item",
+      "floating-whatsapp-button",
+      "floating-call-button",
+      "back-to-top-button",
+      "contact-form-submit-button"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use standard HTML+Tailwind for hero, features, gallery, and layout structures to maintain the asymmetrical, premium feel. Avoid Shadcn Cards for marketing layouts.",
+    "Use Shadcn UI strictly for interactive logic elements: Accordions (FAQ), Carousels (Testimonials/Transformations). Override their default styles to match the dark glassmorphism theme.",
+    "Implement Lucide React icons for UI elements.",
+    "Apply Framer Motion for scroll-triggered entrance animations (fade up).",
+    "Integrate Lenis for smooth scrolling.",
+    "Use react-fast-marquee or simple CSS infinite scroll for an 'Editorial Ribbon' of brand keywords or services.",
+    "Ensure all fonts are imported properly (Clash Display for headings, Manrope for body text).",
+    "Apply all listed data-testids to the appropriate interactive elements."
+  ]
+}
